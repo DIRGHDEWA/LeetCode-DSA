@@ -2,9 +2,15 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Consistency+over+Motivation.;One+Problem+at+a+Time.;Think.+Code.+Optimize.+Repeat." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Discipline+%3E+Consistency+%3E+Motivation;One+Problem+at+a+Time.;Think.+Code.+Optimize.+Repeat." alt="Typing SVG" />
 
 <br/>
+
+**DISCIPLINE > CONSISTENCY > MOTIVATION**
+
+<sub>Show up. Put in the work. Repeat.</sub>
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
@@ -98,9 +104,9 @@ Each problem is organized by topic and contains its corresponding solution.
 
 ## 📊 Coding Philosophy
 
-> First make it work. Then make it right. Finally, make it efficient.
+> Discipline builds consistency. Consistency creates progress. Motivation follows action.
 
-I focus on consistency, logical thinking, clean code, and understanding why an algorithm works.
+I focus on logical thinking, clean code, and understanding why an algorithm works.
 
 ## 🔗 Connect With Me
 
@@ -120,8 +126,8 @@ I focus on consistency, logical thinking, clean code, and understanding why an a
 
 <div align="center">
 
-### ⚡ Keep Learning. Keep Building. Keep Solving.
+### ⚡ DISCIPLINE > CONSISTENCY > MOTIVATION
 
-<sub>One commit, one concept, one problem at a time.</sub>
+<sub>One commit. One concept. One problem at a time.</sub>
 
 </div>
