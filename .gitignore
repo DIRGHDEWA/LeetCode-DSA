@@ -1,0 +1,21 @@
+
+# Compiled files
+*.exe
+*.out
+*.o
+*.class
+
+# Java build files
+target/
+build/
+
+# C++ build directories
+cmake-build-*/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
